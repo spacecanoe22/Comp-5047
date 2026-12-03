@@ -204,4 +204,12 @@
     <node xmi:type="uml:OpaqueAction" xmi:id="_sTTeMO77EfGDrOrYrl7mXw" name="Verify Live University Portal" incoming="_r-RM4O78EfGDrOrYrl7mXw" outgoing="_unkKYO78EfGDrOrYrl7mXw" inPartition="_N_-M8O7XEfGDrOrYrl7mXw"/>
     <node xmi:type="uml:ActivityFinalNode" xmi:id="_uBh6kO77EfGDrOrYrl7mXw" name="" incoming="_unkKYO78EfGDrOrYrl7mXw" inPartition="_N_-M8O7XEfGDrOrYrl7mXw"/>
   </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="_fLl9EO8nEfGDrOrYrl7mXw" name="UniDorm Platform Operator Subsystem">
+    <packagedElement xmi:type="uml:Component" xmi:id="_s9_V8O8nEfGDrOrYrl7mXw" name="Tenant Provisioning Engine"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_v6s-sO8nEfGDrOrYrl7mXw" name="Tenant Lifecycle &amp; Customisation Manager"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_yJLBYO8nEfGDrOrYrl7mXw" name="SaaS Billing &amp; Metering Service"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_3BLSIO8nEfGDrOrYrl7mXw" name="Immutable Audit &amp; Compliance Logger"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_59EbgO8nEfGDrOrYrl7mXw" name="AI/ML Model Governance &amp; Analytics Engine"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_9wCW0O8nEfGDrOrYrl7mXw" name="Platform Broadcast &amp; Notification Dispatcher"/>
+  </packagedElement>
 </uml:Model>
