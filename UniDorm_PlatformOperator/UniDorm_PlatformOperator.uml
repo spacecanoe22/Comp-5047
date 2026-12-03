@@ -139,4 +139,14 @@
     <ownedEnd xmi:type="uml:Property" xmi:id="_hk3iMO7SEfGDrOrYrl7mXw" name="deploy &amp; monitor ai/ml models" type="_NunbYO7QEfGDrOrYrl7mXw" association="_hk1tAO7SEfGDrOrYrl7mXw"/>
     <ownedEnd xmi:type="uml:Property" xmi:id="_hk3iMe7SEfGDrOrYrl7mXw" name="university client subsystems" type="_ZYxx4O7PEfGDrOrYrl7mXw" association="_hk1tAO7SEfGDrOrYrl7mXw"/>
   </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="_wzPNAO7WEfGDrOrYrl7mXw" name="PO_OnboardTenant_Activity" node="_Dgz3sO7dEfGDrOrYrl7mXw _u8BIgO7dEfGDrOrYrl7mXw _vmBc4O7fEfGDrOrYrl7mXw" group="_N_-M8O7XEfGDrOrYrl7mXw _Q2iKYO7XEfGDrOrYrl7mXw">
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Td7bsO7dEfGDrOrYrl7mXw" inPartition="_N_-M8O7XEfGDrOrYrl7mXw" target="_Dgz3sO7dEfGDrOrYrl7mXw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_32OYgO7fEfGDrOrYrl7mXw" name="Tenant Configuration Request" target="_vmBc4O7fEfGDrOrYrl7mXw" source="_Dgz3sO7dEfGDrOrYrl7mXw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="__shmYO7fEfGDrOrYrl7mXw" inPartition="_Q2iKYO7XEfGDrOrYrl7mXw" target="_u8BIgO7dEfGDrOrYrl7mXw" source="_vmBc4O7fEfGDrOrYrl7mXw"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_N_-M8O7XEfGDrOrYrl7mXw" name="Platform Operator" node="_Dgz3sO7dEfGDrOrYrl7mXw" edge="_Td7bsO7dEfGDrOrYrl7mXw"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_Q2iKYO7XEfGDrOrYrl7mXw" name="Platform Operator Subsystem" node="_u8BIgO7dEfGDrOrYrl7mXw _vmBc4O7fEfGDrOrYrl7mXw" edge="__shmYO7fEfGDrOrYrl7mXw"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_Dgz3sO7dEfGDrOrYrl7mXw" name="Initiate Onboarding and Enter Tenant Config" incoming="_Td7bsO7dEfGDrOrYrl7mXw" outgoing="_32OYgO7fEfGDrOrYrl7mXw" inPartition="_N_-M8O7XEfGDrOrYrl7mXw"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_u8BIgO7dEfGDrOrYrl7mXw" name="Validate Subdomain and UK Region" incoming="__shmYO7fEfGDrOrYrl7mXw" inPartition="_Q2iKYO7XEfGDrOrYrl7mXw"/>
+    <node xmi:type="uml:MergeNode" xmi:id="_vmBc4O7fEfGDrOrYrl7mXw" name="MergeNode6" incoming="_32OYgO7fEfGDrOrYrl7mXw" outgoing="__shmYO7fEfGDrOrYrl7mXw" inPartition="_Q2iKYO7XEfGDrOrYrl7mXw"/>
+  </packagedElement>
 </uml:Model>
