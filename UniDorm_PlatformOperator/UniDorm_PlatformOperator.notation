@@ -627,10 +627,46 @@
               <element xmi:type="uml:ActivityFinalNode" href="UniDorm_PlatformOperator.uml#_ugVz8O7vEfGDrOrYrl7mXw"/>
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uggMAe7vEfGDrOrYrl7mXw" x="174" y="394"/>
             </children>
+            <children xmi:type="notation:Shape" xmi:id="_LVw7kO76EfGDrOrYrl7mXw" type="OpaqueAction_Shape">
+              <children xmi:type="notation:DecorationNode" xmi:id="_LVxioe76EfGDrOrYrl7mXw" type="OpaqueAction_NameLabel"/>
+              <children xmi:type="notation:DecorationNode" xmi:id="_LVxiou76EfGDrOrYrl7mXw" type="OpaqueAction_FloatingNameLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_LVxio-76EfGDrOrYrl7mXw" y="15"/>
+              </children>
+              <element xmi:type="uml:OpaqueAction" href="UniDorm_PlatformOperator.uml#_LVlVYO76EfGDrOrYrl7mXw"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_LVxipO76EfGDrOrYrl7mXw" x="134" y="494"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_QmwUEO76EfGDrOrYrl7mXw" type="ActivityFinalNode_Shape">
+              <children xmi:type="notation:DecorationNode" xmi:id="_Qmw7IO76EfGDrOrYrl7mXw" type="ActivityFinalNode_FloatingNameLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_Qmw7Ie76EfGDrOrYrl7mXw" y="15"/>
+              </children>
+              <children xmi:type="notation:DecorationNode" xmi:id="_Qmw7Iu76EfGDrOrYrl7mXw" type="ActivityFinalNode_StereotypeLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_Qmw7I-76EfGDrOrYrl7mXw" y="15"/>
+              </children>
+              <element xmi:type="uml:ActivityFinalNode" href="UniDorm_PlatformOperator.uml#_QmnxMO76EfGDrOrYrl7mXw"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_QmwUEe76EfGDrOrYrl7mXw" x="194" y="594"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_sTj84O77EfGDrOrYrl7mXw" type="OpaqueAction_Shape">
+              <children xmi:type="notation:DecorationNode" xmi:id="_sTj84u77EfGDrOrYrl7mXw" type="OpaqueAction_NameLabel"/>
+              <children xmi:type="notation:DecorationNode" xmi:id="_sTj84-77EfGDrOrYrl7mXw" type="OpaqueAction_FloatingNameLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_sTj85O77EfGDrOrYrl7mXw" y="15"/>
+              </children>
+              <element xmi:type="uml:OpaqueAction" href="UniDorm_PlatformOperator.uml#_sTTeMO77EfGDrOrYrl7mXw"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_sTj85e77EfGDrOrYrl7mXw" x="193" y="682"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_uBs5sO77EfGDrOrYrl7mXw" type="ActivityFinalNode_Shape">
+              <children xmi:type="notation:DecorationNode" xmi:id="_uBtgwO77EfGDrOrYrl7mXw" type="ActivityFinalNode_FloatingNameLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_uBtgwe77EfGDrOrYrl7mXw" y="15"/>
+              </children>
+              <children xmi:type="notation:DecorationNode" xmi:id="_uBtgwu77EfGDrOrYrl7mXw" type="ActivityFinalNode_StereotypeLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_uBtgw-77EfGDrOrYrl7mXw" y="15"/>
+              </children>
+              <element xmi:type="uml:ActivityFinalNode" href="UniDorm_PlatformOperator.uml#_uBh6kO77EfGDrOrYrl7mXw"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uBs5se77EfGDrOrYrl7mXw" x="214" y="754"/>
+            </children>
             <layoutConstraint xmi:type="notation:Bounds" xmi:id="_OAB3Vu7XEfGDrOrYrl7mXw"/>
           </children>
           <element xmi:type="uml:ActivityPartition" href="UniDorm_PlatformOperator.uml#_N_-M8O7XEfGDrOrYrl7mXw"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_OAB3Ue7XEfGDrOrYrl7mXw" x="15" y="8" width="381" height="661"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_OAB3Ue7XEfGDrOrYrl7mXw" x="15" y="8" width="381" height="841"/>
         </children>
         <children xmi:type="notation:Shape" xmi:id="_Q2j_kO7XEfGDrOrYrl7mXw" type="ActivityPartition_Shape">
           <children xmi:type="notation:DecorationNode" xmi:id="_Q2kmoO7XEfGDrOrYrl7mXw" type="ActivityPartition_NameLabel"/>
@@ -714,12 +750,57 @@
                 <layoutConstraint xmi:type="notation:Location" xmi:id="_aqEXp-7wEfGDrOrYrl7mXw" y="15"/>
               </children>
               <element xmi:type="uml:JoinNode" href="UniDorm_PlatformOperator.uml#_ap70wO7wEfGDrOrYrl7mXw"/>
-              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_aqEXoe7wEfGDrOrYrl7mXw" x="154" y="534"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_aqEXoe7wEfGDrOrYrl7mXw" x="154" y="494"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="__C1gcO7wEfGDrOrYrl7mXw" type="DecisionNode_Shape">
+              <children xmi:type="notation:DecorationNode" xmi:id="__C1gcu7wEfGDrOrYrl7mXw" type="DecisionNode_FloatingNameLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="__C1gc-7wEfGDrOrYrl7mXw" y="15"/>
+              </children>
+              <children xmi:type="notation:DecorationNode" xmi:id="__C1gdO7wEfGDrOrYrl7mXw" type="DecisionNode_DecisionInputLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="__C1gde7wEfGDrOrYrl7mXw" y="15"/>
+              </children>
+              <children xmi:type="notation:DecorationNode" xmi:id="__C1gdu7wEfGDrOrYrl7mXw" type="DecisionNode_StereotypeLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="__C1gd-7wEfGDrOrYrl7mXw" y="15"/>
+              </children>
+              <element xmi:type="uml:DecisionNode" href="UniDorm_PlatformOperator.uml#__CtkoO7wEfGDrOrYrl7mXw"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="__C1gce7wEfGDrOrYrl7mXw" x="154" y="574"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_x0Q3QO75EfGDrOrYrl7mXw" type="OpaqueAction_Shape">
+              <children xmi:type="notation:DecorationNode" xmi:id="_x0Q3Qu75EfGDrOrYrl7mXw" type="OpaqueAction_NameLabel"/>
+              <children xmi:type="notation:DecorationNode" xmi:id="_x0Q3Q-75EfGDrOrYrl7mXw" type="OpaqueAction_FloatingNameLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_x0Q3RO75EfGDrOrYrl7mXw" y="15"/>
+              </children>
+              <element xmi:type="uml:OpaqueAction" href="UniDorm_PlatformOperator.uml#_x0FREO75EfGDrOrYrl7mXw"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_x0Q3Re75EfGDrOrYrl7mXw" x="14" y="634"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_0CebQO75EfGDrOrYrl7mXw" type="OpaqueAction_Shape">
+              <children xmi:type="notation:DecorationNode" xmi:id="_0CebQu75EfGDrOrYrl7mXw" type="OpaqueAction_NameLabel"/>
+              <children xmi:type="notation:DecorationNode" xmi:id="_0CebQ-75EfGDrOrYrl7mXw" type="OpaqueAction_FloatingNameLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_0CebRO75EfGDrOrYrl7mXw" y="15"/>
+              </children>
+              <element xmi:type="uml:OpaqueAction" href="UniDorm_PlatformOperator.uml#_0CV4YO75EfGDrOrYrl7mXw"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_0CebRe75EfGDrOrYrl7mXw" x="14" y="714"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_2V1IgO76EfGDrOrYrl7mXw" type="OpaqueAction_Shape">
+              <children xmi:type="notation:DecorationNode" xmi:id="_2V1vke76EfGDrOrYrl7mXw" type="OpaqueAction_NameLabel"/>
+              <children xmi:type="notation:DecorationNode" xmi:id="_2V1vku76EfGDrOrYrl7mXw" type="OpaqueAction_FloatingNameLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_2V1vk-76EfGDrOrYrl7mXw" y="15"/>
+              </children>
+              <element xmi:type="uml:OpaqueAction" href="UniDorm_PlatformOperator.uml#_2VqJYO76EfGDrOrYrl7mXw"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_2V1vlO76EfGDrOrYrl7mXw" x="214" y="634"/>
+            </children>
+            <children xmi:type="notation:Shape" xmi:id="_2y5fAO76EfGDrOrYrl7mXw" type="OpaqueAction_Shape">
+              <children xmi:type="notation:DecorationNode" xmi:id="_2y5fAu76EfGDrOrYrl7mXw" type="OpaqueAction_NameLabel"/>
+              <children xmi:type="notation:DecorationNode" xmi:id="_2y5fA-76EfGDrOrYrl7mXw" type="OpaqueAction_FloatingNameLabel">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_2y5fBO76EfGDrOrYrl7mXw" y="15"/>
+              </children>
+              <element xmi:type="uml:OpaqueAction" href="UniDorm_PlatformOperator.uml#_2yq1gO76EfGDrOrYrl7mXw"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_2y5fBe76EfGDrOrYrl7mXw" x="214" y="714"/>
             </children>
             <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Q2kmpO7XEfGDrOrYrl7mXw"/>
           </children>
           <element xmi:type="uml:ActivityPartition" href="UniDorm_PlatformOperator.uml#_Q2iKYO7XEfGDrOrYrl7mXw"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Q2j_ke7XEfGDrOrYrl7mXw" x="415" y="8" width="401" height="661"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Q2j_ke7XEfGDrOrYrl7mXw" x="415" y="8" width="461" height="841"/>
         </children>
         <layoutConstraint xmi:type="notation:Bounds" xmi:id="_yxEywe7WEfGDrOrYrl7mXw"/>
       </children>
@@ -808,7 +889,7 @@
       </children>
       <styles xmi:type="notation:FontStyle" xmi:id="_4d_awe7tEfGDrOrYrl7mXw"/>
       <element xmi:type="uml:ControlFlow" href="UniDorm_PlatformOperator.uml#_4d3e8O7tEfGDrOrYrl7mXw"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_4d_awu7tEfGDrOrYrl7mXw" points="[425, 5, 428, -4]$[415, 80, 418, 71]"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_4d_awu7tEfGDrOrYrl7mXw" points="[1035, 205, -643984, -643984]$[1028, 331, -643984, -643984]"/>
       <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_4eKZ4O7tEfGDrOrYrl7mXw" id="(0.44776119402985076,1.0)"/>
       <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_4eKZ4e7tEfGDrOrYrl7mXw" id="(0.5,0.0)"/>
     </edges>
@@ -978,60 +1059,267 @@
     </edges>
     <edges xmi:type="notation:Connector" xmi:id="_cxW0QO7wEfGDrOrYrl7mXw" type="ControlFlow_Edge" source="_FlWnsO7wEfGDrOrYrl7mXw" target="_aqEXoO7wEfGDrOrYrl7mXw">
       <children xmi:type="notation:DecorationNode" xmi:id="_cxXbUO7wEfGDrOrYrl7mXw" type="ControlFlow_NameLabel">
-        <layoutConstraint xmi:type="notation:Location" xmi:id="_cxXbUe7wEfGDrOrYrl7mXw" y="20"/>
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_9jz9sO7wEfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_cxXbUe7wEfGDrOrYrl7mXw" x="-28" y="18"/>
       </children>
       <children xmi:type="notation:DecorationNode" xmi:id="_cxXbUu7wEfGDrOrYrl7mXw" type="ControlFlow_WeightLabel">
-        <layoutConstraint xmi:type="notation:Location" xmi:id="_cxXbU-7wEfGDrOrYrl7mXw" y="20"/>
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_9kEcYO7wEfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_cxXbU-7wEfGDrOrYrl7mXw" x="-1" y="18"/>
       </children>
       <children xmi:type="notation:DecorationNode" xmi:id="_cxXbVO7wEfGDrOrYrl7mXw" type="ControlFlow_GuardLabel">
-        <layoutConstraint xmi:type="notation:Location" xmi:id="_cxXbVe7wEfGDrOrYrl7mXw" y="20"/>
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_9kJ78O7wEfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_cxXbVe7wEfGDrOrYrl7mXw" x="27" y="18"/>
       </children>
       <children xmi:type="notation:DecorationNode" xmi:id="_cxXbVu7wEfGDrOrYrl7mXw" type="ControlFlow_StereotypeLabel">
-        <layoutConstraint xmi:type="notation:Location" xmi:id="_cxXbV-7wEfGDrOrYrl7mXw" y="-20"/>
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_9kUUAO7wEfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_cxXbV-7wEfGDrOrYrl7mXw" y="-18"/>
       </children>
       <styles xmi:type="notation:FontStyle" xmi:id="_cxW0Qe7wEfGDrOrYrl7mXw"/>
       <element xmi:type="uml:ControlFlow" href="UniDorm_PlatformOperator.uml#_cw9LoO7wEfGDrOrYrl7mXw"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_cxW0Qu7wEfGDrOrYrl7mXw" points="[0, 306, 359, -106]$[64, 486, 423, 74]"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_cxW0Qu7wEfGDrOrYrl7mXw" points="[496, 739, -643984, -643984]$[986, 646, -643984, -643984]"/>
       <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_cxuAoO7wEfGDrOrYrl7mXw" id="(0.6114649681528662,0.825)"/>
       <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_cxuAoe7wEfGDrOrYrl7mXw" id="(0.3,0.3)"/>
     </edges>
     <edges xmi:type="notation:Connector" xmi:id="_dtxZMO7wEfGDrOrYrl7mXw" type="ControlFlow_Edge" source="_K09gIO7wEfGDrOrYrl7mXw" target="_aqEXoO7wEfGDrOrYrl7mXw">
       <children xmi:type="notation:DecorationNode" xmi:id="_dtxZM-7wEfGDrOrYrl7mXw" type="ControlFlow_NameLabel">
-        <layoutConstraint xmi:type="notation:Location" xmi:id="_dtxZNO7wEfGDrOrYrl7mXw" y="20"/>
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_9kZzkO7wEfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_dtxZNO7wEfGDrOrYrl7mXw" x="-19" y="17"/>
       </children>
       <children xmi:type="notation:DecorationNode" xmi:id="_dtxZNe7wEfGDrOrYrl7mXw" type="ControlFlow_WeightLabel">
-        <layoutConstraint xmi:type="notation:Location" xmi:id="_dtxZNu7wEfGDrOrYrl7mXw" y="20"/>
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_9kesEO7wEfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_dtxZNu7wEfGDrOrYrl7mXw" x="-1" y="18"/>
       </children>
       <children xmi:type="notation:DecorationNode" xmi:id="_dtxZN-7wEfGDrOrYrl7mXw" type="ControlFlow_GuardLabel">
-        <layoutConstraint xmi:type="notation:Location" xmi:id="_dtxZOO7wEfGDrOrYrl7mXw" y="20"/>
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_9kkLoO7wEfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_dtxZOO7wEfGDrOrYrl7mXw" x="18" y="18"/>
       </children>
       <children xmi:type="notation:DecorationNode" xmi:id="_dtxZOe7wEfGDrOrYrl7mXw" type="ControlFlow_StereotypeLabel">
-        <layoutConstraint xmi:type="notation:Location" xmi:id="_dtxZOu7wEfGDrOrYrl7mXw" y="-20"/>
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_9kprMO7wEfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_dtxZOu7wEfGDrOrYrl7mXw" y="-19"/>
       </children>
       <styles xmi:type="notation:FontStyle" xmi:id="_dtxZMe7wEfGDrOrYrl7mXw"/>
       <element xmi:type="uml:ControlFlow" href="UniDorm_PlatformOperator.uml#_dtivsO7wEfGDrOrYrl7mXw"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_dtxZMu7wEfGDrOrYrl7mXw" points="[0, 307, 409, -46]$[21, 427, 430, 74]"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_dtxZMu7wEfGDrOrYrl7mXw" points="[549, 799, -643984, -643984]$[996, 646, -643984, -643984]"/>
       <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_duHXcO7wEfGDrOrYrl7mXw" id="(0.645,0.8)"/>
       <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_duHXce7wEfGDrOrYrl7mXw" id="(0.6,0.3)"/>
     </edges>
     <edges xmi:type="notation:Connector" xmi:id="_ebbJYO7wEfGDrOrYrl7mXw" type="ControlFlow_Edge" source="_Hzmn8O7wEfGDrOrYrl7mXw" target="_aqEXoO7wEfGDrOrYrl7mXw">
       <children xmi:type="notation:DecorationNode" xmi:id="_ebbJY-7wEfGDrOrYrl7mXw" type="ControlFlow_NameLabel">
-        <layoutConstraint xmi:type="notation:Location" xmi:id="_ebbJZO7wEfGDrOrYrl7mXw" y="20"/>
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_9kvx0O7wEfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_ebbJZO7wEfGDrOrYrl7mXw" x="-17" y="16"/>
       </children>
       <children xmi:type="notation:DecorationNode" xmi:id="_ebbJZe7wEfGDrOrYrl7mXw" type="ControlFlow_WeightLabel">
-        <layoutConstraint xmi:type="notation:Location" xmi:id="_ebbJZu7wEfGDrOrYrl7mXw" y="20"/>
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_9k5i0O7wEfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_ebbJZu7wEfGDrOrYrl7mXw" x="1" y="17"/>
       </children>
       <children xmi:type="notation:DecorationNode" xmi:id="_ebbJZ-7wEfGDrOrYrl7mXw" type="ControlFlow_GuardLabel">
-        <layoutConstraint xmi:type="notation:Location" xmi:id="_ebbJaO7wEfGDrOrYrl7mXw" y="20"/>
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_9lFJAO7wEfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_ebbJaO7wEfGDrOrYrl7mXw" x="17" y="17"/>
       </children>
       <children xmi:type="notation:DecorationNode" xmi:id="_ebbwcO7wEfGDrOrYrl7mXw" type="ControlFlow_StereotypeLabel">
-        <layoutConstraint xmi:type="notation:Location" xmi:id="_ebcXgO7wEfGDrOrYrl7mXw" y="-20"/>
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_9lKokO7wEfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_ebcXgO7wEfGDrOrYrl7mXw" y="-18"/>
       </children>
       <styles xmi:type="notation:FontStyle" xmi:id="_ebbJYe7wEfGDrOrYrl7mXw"/>
       <element xmi:type="uml:ControlFlow" href="UniDorm_PlatformOperator.uml#_ebO8IO7wEfGDrOrYrl7mXw"/>
-      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ebbJYu7wEfGDrOrYrl7mXw" points="[0, 306, 517, -1]$[-95, 366, 422, 59]"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_ebbJYu7wEfGDrOrYrl7mXw" points="[655, 859, -643984, -643984]$[986, 646, -643984, -643984]"/>
       <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ebxHoO7wEfGDrOrYrl7mXw" id="(0.3142857142857143,0.825)"/>
       <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_ebxHoe7wEfGDrOrYrl7mXw" id="(0.4,0.675)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="__2S9sO7wEfGDrOrYrl7mXw" type="ControlFlow_Edge" source="_aqEXoO7wEfGDrOrYrl7mXw" target="__C1gcO7wEfGDrOrYrl7mXw">
+      <children xmi:type="notation:DecorationNode" xmi:id="__2S9s-7wEfGDrOrYrl7mXw" type="ControlFlow_NameLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_AY8-0O7xEfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="__2S9tO7wEfGDrOrYrl7mXw" x="-9" y="19"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="__2S9te7wEfGDrOrYrl7mXw" type="ControlFlow_WeightLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_AZH98O7xEfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="__2S9tu7wEfGDrOrYrl7mXw" x="-1" y="18"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="__2TkwO7wEfGDrOrYrl7mXw" type="ControlFlow_GuardLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_AZP5wO7xEfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="__2Tkwe7wEfGDrOrYrl7mXw" x="9" y="18"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="__2Tkwu7wEfGDrOrYrl7mXw" type="ControlFlow_StereotypeLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_AZWAYO7xEfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="__2Tkw-7wEfGDrOrYrl7mXw" y="-19"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="__2S9se7wEfGDrOrYrl7mXw"/>
+      <element xmi:type="uml:ControlFlow" href="UniDorm_PlatformOperator.uml#__2FiUO7wEfGDrOrYrl7mXw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="__2S9su7wEfGDrOrYrl7mXw" points="[580, 600, -643984, -643984]$[590, 660, -643984, -643984]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="__2nt0O7wEfGDrOrYrl7mXw" id="(0.0,1.0)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="__2nt0e7wEfGDrOrYrl7mXw" id="(0.5,0.0)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_5PbBQO75EfGDrOrYrl7mXw" type="ControlFlow_Edge" source="__C1gcO7wEfGDrOrYrl7mXw" target="_x0Q3QO75EfGDrOrYrl7mXw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_5PbBQ-75EfGDrOrYrl7mXw" type="ControlFlow_NameLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_zwZ-YO76EfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_5PbBRO75EfGDrOrYrl7mXw" x="-10" y="18"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_5PbBRe75EfGDrOrYrl7mXw" type="ControlFlow_WeightLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_zwhTIO76EfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_5PbBRu75EfGDrOrYrl7mXw" x="1" y="17"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_5PbBR-75EfGDrOrYrl7mXw" type="ControlFlow_GuardLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_zwon4O76EfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_5PbBSO75EfGDrOrYrl7mXw" x="68" y="49"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_5PbBSe75EfGDrOrYrl7mXw" type="ControlFlow_StereotypeLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_zwyY4O76EfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_5PbBSu75EfGDrOrYrl7mXw" y="-19"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_5PbBQe75EfGDrOrYrl7mXw"/>
+      <element xmi:type="uml:ControlFlow" href="UniDorm_PlatformOperator.uml#_5PPbEO75EfGDrOrYrl7mXw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_5PbBQu75EfGDrOrYrl7mXw" points="[583, 186, -643984, -643984]$[540, 226, -643984, -643984]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_5P5iYO75EfGDrOrYrl7mXw" id="(0.16666666666666857,0.6666666666666666)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_5P5iYe75EfGDrOrYrl7mXw" id="(0.5181347150259067,0.225)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_E-WtkO76EfGDrOrYrl7mXw" type="ControlFlow_Edge" source="_x0Q3QO75EfGDrOrYrl7mXw" target="_0CebQO75EfGDrOrYrl7mXw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_E-XUoO76EfGDrOrYrl7mXw" type="ControlFlow_NameLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_zv2kwO76EfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_E-XUoe76EfGDrOrYrl7mXw" x="5" y="17"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_E-XUou76EfGDrOrYrl7mXw" type="ControlFlow_WeightLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_zwDZEO76EfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_E-XUo-76EfGDrOrYrl7mXw" x="1" y="18"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_E-XUpO76EfGDrOrYrl7mXw" type="ControlFlow_GuardLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_zwMjAO76EfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_E-XUpe76EfGDrOrYrl7mXw" x="7" y="19"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_E-XUpu76EfGDrOrYrl7mXw" type="ControlFlow_StereotypeLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_zwTQsO76EfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_E-XUp-76EfGDrOrYrl7mXw" x="-1" y="-19"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_E-Wtke76EfGDrOrYrl7mXw"/>
+      <element xmi:type="uml:ControlFlow" href="UniDorm_PlatformOperator.uml#_E-IrIO76EfGDrOrYrl7mXw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_E-Wtku76EfGDrOrYrl7mXw" points="[517, 740, -643984, -643984]$[513, 780, -643984, -643984]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_E-45EO76EfGDrOrYrl7mXw" id="(0.5025906735751295,0.75)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_E-5gIO76EfGDrOrYrl7mXw" id="(0.5166666666666667,0.325)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_VIidMO76EfGDrOrYrl7mXw" type="ControlFlow_Edge" source="_0CebQO75EfGDrOrYrl7mXw" target="_LVw7kO76EfGDrOrYrl7mXw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_VIidM-76EfGDrOrYrl7mXw" type="ControlFlow_NameLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_0CsoQO76EfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_VIidNO76EfGDrOrYrl7mXw" x="-37" y="31"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_VIidNe76EfGDrOrYrl7mXw" type="ControlFlow_WeightLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_0C0kEO76EfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_VIidNu76EfGDrOrYrl7mXw" x="-1" y="17"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_VIidN-76EfGDrOrYrl7mXw" type="ControlFlow_GuardLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_0C8f4O76EfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_VIidOO76EfGDrOrYrl7mXw" x="33" y="19"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_VIidOe76EfGDrOrYrl7mXw" type="ControlFlow_StereotypeLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_0DB_cO76EfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_VIidOu76EfGDrOrYrl7mXw" y="-19"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_VIidMe76EfGDrOrYrl7mXw"/>
+      <element xmi:type="uml:ControlFlow" href="UniDorm_PlatformOperator.uml#_VIQJUO76EfGDrOrYrl7mXw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_VIidMu76EfGDrOrYrl7mXw" points="[0, -10, 145, 189]$[-145, -190, 0, 9]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_VI4bcO76EfGDrOrYrl7mXw" id="(0.15555555555555556,0.25)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_VI4bce76EfGDrOrYrl7mXw" id="(0.9367816091954023,0.775)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_b5WCoO76EfGDrOrYrl7mXw" type="ControlFlow_Edge" source="_LVw7kO76EfGDrOrYrl7mXw" target="_QmwUEO76EfGDrOrYrl7mXw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_b5WCo-76EfGDrOrYrl7mXw" type="ControlFlow_NameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_b5WCpO76EfGDrOrYrl7mXw" y="20"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_b5WCpe76EfGDrOrYrl7mXw" type="ControlFlow_WeightLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_b5WCpu76EfGDrOrYrl7mXw" y="20"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_b5WCp-76EfGDrOrYrl7mXw" type="ControlFlow_GuardLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_b5WCqO76EfGDrOrYrl7mXw" y="20"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_b5WCqe76EfGDrOrYrl7mXw" type="ControlFlow_StereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_b5WCqu76EfGDrOrYrl7mXw" y="-20"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_b5WCoe76EfGDrOrYrl7mXw"/>
+      <element xmi:type="uml:ControlFlow" href="UniDorm_PlatformOperator.uml#_b5InQO76EfGDrOrYrl7mXw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_b5WCou76EfGDrOrYrl7mXw" points="[0, 418, 41, 1]$[-17, 480, 24, 63]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_b5qLsO76EfGDrOrYrl7mXw" id="(0.46551724137931033,0.75)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_b5qLse76EfGDrOrYrl7mXw" id="(0.3,0.25)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_AQfa0O77EfGDrOrYrl7mXw" type="ControlFlow_Edge" source="__C1gcO7wEfGDrOrYrl7mXw" target="_2V1IgO76EfGDrOrYrl7mXw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_AQfa0-77EfGDrOrYrl7mXw" type="ControlFlow_NameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_AQfa1O77EfGDrOrYrl7mXw" y="20"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_AQfa1e77EfGDrOrYrl7mXw" type="ControlFlow_WeightLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_AQfa1u77EfGDrOrYrl7mXw" y="20"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_AQfa1-77EfGDrOrYrl7mXw" type="ControlFlow_GuardLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_AQfa2O77EfGDrOrYrl7mXw" x="105" y="-41"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_AQfa2e77EfGDrOrYrl7mXw" type="ControlFlow_StereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_AQfa2u77EfGDrOrYrl7mXw" y="-20"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_AQfa0e77EfGDrOrYrl7mXw"/>
+      <element xmi:type="uml:ControlFlow" href="UniDorm_PlatformOperator.uml#_AQQKQO77EfGDrOrYrl7mXw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_AQfa0u77EfGDrOrYrl7mXw" points="[563, 252, -643984, -643984]$[658, 292, -643984, -643984]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_AQ31UO77EfGDrOrYrl7mXw" id="(0.16666666666666857,0.6666666666666666)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_AQ31Ue77EfGDrOrYrl7mXw" id="(0.19,0.275)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_H2EsIO77EfGDrOrYrl7mXw" type="ControlFlow_Edge" source="_2V1IgO76EfGDrOrYrl7mXw" target="_2y5fAO76EfGDrOrYrl7mXw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_H2FTMO77EfGDrOrYrl7mXw" type="ControlFlow_NameLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_H2FTMe77EfGDrOrYrl7mXw" y="20"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_H2FTMu77EfGDrOrYrl7mXw" type="ControlFlow_WeightLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_H2FTM-77EfGDrOrYrl7mXw" y="20"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_H2FTNO77EfGDrOrYrl7mXw" type="ControlFlow_GuardLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_H2FTNe77EfGDrOrYrl7mXw" y="20"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_H2FTNu77EfGDrOrYrl7mXw" type="ControlFlow_StereotypeLabel">
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_H2FTN-77EfGDrOrYrl7mXw" y="-20"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_H2EsIe77EfGDrOrYrl7mXw"/>
+      <element xmi:type="uml:ControlFlow" href="UniDorm_PlatformOperator.uml#_H100gO77EfGDrOrYrl7mXw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_H2EsIu77EfGDrOrYrl7mXw" points="[719, 740, -643984, -643984]$[714, 780, -643984, -643984]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_H2dtsO77EfGDrOrYrl7mXw" id="(0.495,0.825)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_H2dtse77EfGDrOrYrl7mXw" id="(0.5053763440860215,0.275)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_r-f2YO78EfGDrOrYrl7mXw" type="ControlFlow_Edge" source="_2y5fAO76EfGDrOrYrl7mXw" target="_sTj84O77EfGDrOrYrl7mXw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_r-f2Y-78EfGDrOrYrl7mXw" type="ControlFlow_NameLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_sbbC8O78EfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_r-f2ZO78EfGDrOrYrl7mXw" x="-44" y="18"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_r-f2Ze78EfGDrOrYrl7mXw" type="ControlFlow_WeightLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_sblbAO78EfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_r-f2Zu78EfGDrOrYrl7mXw" x="-2" y="17"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_r-f2Z-78EfGDrOrYrl7mXw" type="ControlFlow_GuardLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_sbvMAO78EfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_r-f2aO78EfGDrOrYrl7mXw" x="45" y="18"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_r-f2ae78EfGDrOrYrl7mXw" type="ControlFlow_StereotypeLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_sb3u4O78EfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_r-f2au78EfGDrOrYrl7mXw" y="-19"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_r-f2Ye78EfGDrOrYrl7mXw"/>
+      <element xmi:type="uml:ControlFlow" href="UniDorm_PlatformOperator.uml#_r-RM4O78EfGDrOrYrl7mXw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_r-f2Yu78EfGDrOrYrl7mXw" points="[652, 820, -643984, -643984]$[480, 840, -643984, -643984]$[360, 788, -643984, -643984]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_r-1NkO78EfGDrOrYrl7mXw" id="(0.06451612903225806,1.0)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_r-1Nke78EfGDrOrYrl7mXw" id="(0.9038461538461539,1.0)"/>
+    </edges>
+    <edges xmi:type="notation:Connector" xmi:id="_un3sYO78EfGDrOrYrl7mXw" type="ControlFlow_Edge" source="_sTj84O77EfGDrOrYrl7mXw" target="_uBs5sO77EfGDrOrYrl7mXw">
+      <children xmi:type="notation:DecorationNode" xmi:id="_un3sY-78EfGDrOrYrl7mXw" type="ControlFlow_NameLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_vbT7gO78EfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_un3sZO78EfGDrOrYrl7mXw" x="-8" y="20"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_un3sZe78EfGDrOrYrl7mXw" type="ControlFlow_WeightLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_vbe6oO78EfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_un3sZu78EfGDrOrYrl7mXw" y="20"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_un3sZ-78EfGDrOrYrl7mXw" type="ControlFlow_GuardLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_vbm2cO78EfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_un3saO78EfGDrOrYrl7mXw" x="7" y="20"/>
+      </children>
+      <children xmi:type="notation:DecorationNode" xmi:id="_un3sae78EfGDrOrYrl7mXw" type="ControlFlow_StereotypeLabel">
+        <styles xmi:type="notation:BooleanValueStyle" xmi:id="_vbuyQO78EfGDrOrYrl7mXw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+        <layoutConstraint xmi:type="notation:Location" xmi:id="_un3sau78EfGDrOrYrl7mXw" y="-20"/>
+      </children>
+      <styles xmi:type="notation:FontStyle" xmi:id="_un3sYe78EfGDrOrYrl7mXw"/>
+      <element xmi:type="uml:ControlFlow" href="UniDorm_PlatformOperator.uml#_unkKYO78EfGDrOrYrl7mXw"/>
+      <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_un3sYu78EfGDrOrYrl7mXw" points="[-7, 438, 24, 14]$[-7, 488, 24, 64]"/>
+      <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uoQG4O78EfGDrOrYrl7mXw" id="(0.3076923076923077,0.75)"/>
+      <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_uoQG4e78EfGDrOrYrl7mXw" id="(0.45,0.15)"/>
     </edges>
   </notation:Diagram>
 </xmi:XMI>
