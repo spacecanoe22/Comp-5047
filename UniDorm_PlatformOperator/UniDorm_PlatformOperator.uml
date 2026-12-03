@@ -139,14 +139,47 @@
     <ownedEnd xmi:type="uml:Property" xmi:id="_hk3iMO7SEfGDrOrYrl7mXw" name="deploy &amp; monitor ai/ml models" type="_NunbYO7QEfGDrOrYrl7mXw" association="_hk1tAO7SEfGDrOrYrl7mXw"/>
     <ownedEnd xmi:type="uml:Property" xmi:id="_hk3iMe7SEfGDrOrYrl7mXw" name="university client subsystems" type="_ZYxx4O7PEfGDrOrYrl7mXw" association="_hk1tAO7SEfGDrOrYrl7mXw"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Activity" xmi:id="_wzPNAO7WEfGDrOrYrl7mXw" name="PO_OnboardTenant_Activity" node="_Dgz3sO7dEfGDrOrYrl7mXw _u8BIgO7dEfGDrOrYrl7mXw _vmBc4O7fEfGDrOrYrl7mXw" group="_N_-M8O7XEfGDrOrYrl7mXw _Q2iKYO7XEfGDrOrYrl7mXw">
+  <packagedElement xmi:type="uml:Activity" xmi:id="_wzPNAO7WEfGDrOrYrl7mXw" name="PO_OnboardTenant_Activity" node="_Dgz3sO7dEfGDrOrYrl7mXw _u8BIgO7dEfGDrOrYrl7mXw _vmBc4O7fEfGDrOrYrl7mXw _R_2MwO7gEfGDrOrYrl7mXw _1mmW4O7tEfGDrOrYrl7mXw _-L4xsO7tEfGDrOrYrl7mXw _DtTL0O7uEfGDrOrYrl7mXw _ugVz8O7vEfGDrOrYrl7mXw _7ZQAEO7vEfGDrOrYrl7mXw _FlP6AO7wEfGDrOrYrl7mXw _HzYlgO7wEfGDrOrYrl7mXw _K02LYO7wEfGDrOrYrl7mXw _ap70wO7wEfGDrOrYrl7mXw" group="_N_-M8O7XEfGDrOrYrl7mXw _Q2iKYO7XEfGDrOrYrl7mXw">
     <edge xmi:type="uml:ControlFlow" xmi:id="_Td7bsO7dEfGDrOrYrl7mXw" inPartition="_N_-M8O7XEfGDrOrYrl7mXw" target="_Dgz3sO7dEfGDrOrYrl7mXw"/>
     <edge xmi:type="uml:ControlFlow" xmi:id="_32OYgO7fEfGDrOrYrl7mXw" name="Tenant Configuration Request" target="_vmBc4O7fEfGDrOrYrl7mXw" source="_Dgz3sO7dEfGDrOrYrl7mXw"/>
     <edge xmi:type="uml:ControlFlow" xmi:id="__shmYO7fEfGDrOrYrl7mXw" inPartition="_Q2iKYO7XEfGDrOrYrl7mXw" target="_u8BIgO7dEfGDrOrYrl7mXw" source="_vmBc4O7fEfGDrOrYrl7mXw"/>
-    <group xmi:type="uml:ActivityPartition" xmi:id="_N_-M8O7XEfGDrOrYrl7mXw" name="Platform Operator" node="_Dgz3sO7dEfGDrOrYrl7mXw" edge="_Td7bsO7dEfGDrOrYrl7mXw"/>
-    <group xmi:type="uml:ActivityPartition" xmi:id="_Q2iKYO7XEfGDrOrYrl7mXw" name="Platform Operator Subsystem" node="_u8BIgO7dEfGDrOrYrl7mXw _vmBc4O7fEfGDrOrYrl7mXw" edge="__shmYO7fEfGDrOrYrl7mXw"/>
-    <node xmi:type="uml:OpaqueAction" xmi:id="_Dgz3sO7dEfGDrOrYrl7mXw" name="Initiate Onboarding and Enter Tenant Config" incoming="_Td7bsO7dEfGDrOrYrl7mXw" outgoing="_32OYgO7fEfGDrOrYrl7mXw" inPartition="_N_-M8O7XEfGDrOrYrl7mXw"/>
-    <node xmi:type="uml:OpaqueAction" xmi:id="_u8BIgO7dEfGDrOrYrl7mXw" name="Validate Subdomain and UK Region" incoming="__shmYO7fEfGDrOrYrl7mXw" inPartition="_Q2iKYO7XEfGDrOrYrl7mXw"/>
-    <node xmi:type="uml:MergeNode" xmi:id="_vmBc4O7fEfGDrOrYrl7mXw" name="MergeNode6" incoming="_32OYgO7fEfGDrOrYrl7mXw" outgoing="__shmYO7fEfGDrOrYrl7mXw" inPartition="_Q2iKYO7XEfGDrOrYrl7mXw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_URoCIO7gEfGDrOrYrl7mXw" inPartition="_N_-M8O7XEfGDrOrYrl7mXw" target="_Dgz3sO7dEfGDrOrYrl7mXw" source="_R_2MwO7gEfGDrOrYrl7mXw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_4d3e8O7tEfGDrOrYrl7mXw" inPartition="_Q2iKYO7XEfGDrOrYrl7mXw" target="_1mmW4O7tEfGDrOrYrl7mXw" source="_u8BIgO7dEfGDrOrYrl7mXw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_UMzrMO7uEfGDrOrYrl7mXw" inPartition="_N_-M8O7XEfGDrOrYrl7mXw" target="_DtTL0O7uEfGDrOrYrl7mXw" source="_-L4xsO7tEfGDrOrYrl7mXw">
+      <guard xmi:type="uml:LiteralString" xmi:id="_ZMbm4O7uEfGDrOrYrl7mXw" name="" value=""/>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="__SjCUO7uEfGDrOrYrl7mXw" target="_-L4xsO7tEfGDrOrYrl7mXw" source="_1mmW4O7tEfGDrOrYrl7mXw">
+      <guard xmi:type="uml:LiteralString" xmi:id="_MXW8cO7vEfGDrOrYrl7mXw" name="" value="Invalid Config or Non-UK Region"/>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_VnhgQO7vEfGDrOrYrl7mXw" inPartition="_N_-M8O7XEfGDrOrYrl7mXw" target="_R_2MwO7gEfGDrOrYrl7mXw" source="_DtTL0O7uEfGDrOrYrl7mXw">
+      <guard xmi:type="uml:LiteralString" xmi:id="_csHkYO7vEfGDrOrYrl7mXw" name="" value="Retry"/>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_wqhMgO7vEfGDrOrYrl7mXw" inPartition="_N_-M8O7XEfGDrOrYrl7mXw" target="_ugVz8O7vEfGDrOrYrl7mXw" source="_DtTL0O7uEfGDrOrYrl7mXw">
+      <guard xmi:type="uml:LiteralString" xmi:id="_x__xsO7vEfGDrOrYrl7mXw" name="" value="Cancel"/>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_-0sMMO7vEfGDrOrYrl7mXw" inPartition="_Q2iKYO7XEfGDrOrYrl7mXw" target="_7ZQAEO7vEfGDrOrYrl7mXw" source="_1mmW4O7tEfGDrOrYrl7mXw">
+      <guard xmi:type="uml:LiteralString" xmi:id="_ABy4gO7wEfGDrOrYrl7mXw" name="" value="Valid Config"/>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_TZr6QO7wEfGDrOrYrl7mXw" inPartition="_Q2iKYO7XEfGDrOrYrl7mXw" target="_FlP6AO7wEfGDrOrYrl7mXw" source="_7ZQAEO7vEfGDrOrYrl7mXw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_UbtX8O7wEfGDrOrYrl7mXw" inPartition="_Q2iKYO7XEfGDrOrYrl7mXw" target="_K02LYO7wEfGDrOrYrl7mXw" source="_7ZQAEO7vEfGDrOrYrl7mXw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_VGCuYO7wEfGDrOrYrl7mXw" inPartition="_Q2iKYO7XEfGDrOrYrl7mXw" target="_HzYlgO7wEfGDrOrYrl7mXw" source="_7ZQAEO7vEfGDrOrYrl7mXw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_cw9LoO7wEfGDrOrYrl7mXw" inPartition="_Q2iKYO7XEfGDrOrYrl7mXw" target="_ap70wO7wEfGDrOrYrl7mXw" source="_FlP6AO7wEfGDrOrYrl7mXw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_dtivsO7wEfGDrOrYrl7mXw" inPartition="_Q2iKYO7XEfGDrOrYrl7mXw" target="_ap70wO7wEfGDrOrYrl7mXw" source="_K02LYO7wEfGDrOrYrl7mXw"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_ebO8IO7wEfGDrOrYrl7mXw" inPartition="_Q2iKYO7XEfGDrOrYrl7mXw" target="_ap70wO7wEfGDrOrYrl7mXw" source="_HzYlgO7wEfGDrOrYrl7mXw"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_N_-M8O7XEfGDrOrYrl7mXw" name="Platform Operator" node="_Dgz3sO7dEfGDrOrYrl7mXw _R_2MwO7gEfGDrOrYrl7mXw _-L4xsO7tEfGDrOrYrl7mXw _DtTL0O7uEfGDrOrYrl7mXw _ugVz8O7vEfGDrOrYrl7mXw" edge="_Td7bsO7dEfGDrOrYrl7mXw _URoCIO7gEfGDrOrYrl7mXw _UMzrMO7uEfGDrOrYrl7mXw _VnhgQO7vEfGDrOrYrl7mXw _wqhMgO7vEfGDrOrYrl7mXw"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_Q2iKYO7XEfGDrOrYrl7mXw" name="Platform Operator Subsystem" node="_u8BIgO7dEfGDrOrYrl7mXw _vmBc4O7fEfGDrOrYrl7mXw _1mmW4O7tEfGDrOrYrl7mXw _7ZQAEO7vEfGDrOrYrl7mXw _FlP6AO7wEfGDrOrYrl7mXw _HzYlgO7wEfGDrOrYrl7mXw _K02LYO7wEfGDrOrYrl7mXw _ap70wO7wEfGDrOrYrl7mXw" edge="__shmYO7fEfGDrOrYrl7mXw _4d3e8O7tEfGDrOrYrl7mXw _-0sMMO7vEfGDrOrYrl7mXw _TZr6QO7wEfGDrOrYrl7mXw _UbtX8O7wEfGDrOrYrl7mXw _VGCuYO7wEfGDrOrYrl7mXw _cw9LoO7wEfGDrOrYrl7mXw _dtivsO7wEfGDrOrYrl7mXw _ebO8IO7wEfGDrOrYrl7mXw"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_Dgz3sO7dEfGDrOrYrl7mXw" name="Initiate Onboarding and Enter Tenant Config" incoming="_Td7bsO7dEfGDrOrYrl7mXw _URoCIO7gEfGDrOrYrl7mXw" outgoing="_32OYgO7fEfGDrOrYrl7mXw" inPartition="_N_-M8O7XEfGDrOrYrl7mXw"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_u8BIgO7dEfGDrOrYrl7mXw" name="Validate Subdomain and UK Region" incoming="__shmYO7fEfGDrOrYrl7mXw" outgoing="_4d3e8O7tEfGDrOrYrl7mXw" inPartition="_Q2iKYO7XEfGDrOrYrl7mXw"/>
+    <node xmi:type="uml:MergeNode" xmi:id="_vmBc4O7fEfGDrOrYrl7mXw" name="" incoming="_32OYgO7fEfGDrOrYrl7mXw" outgoing="__shmYO7fEfGDrOrYrl7mXw" inPartition="_Q2iKYO7XEfGDrOrYrl7mXw"/>
+    <node xmi:type="uml:MergeNode" xmi:id="_R_2MwO7gEfGDrOrYrl7mXw" name="" incoming="_VnhgQO7vEfGDrOrYrl7mXw" outgoing="_URoCIO7gEfGDrOrYrl7mXw" inPartition="_N_-M8O7XEfGDrOrYrl7mXw"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_1mmW4O7tEfGDrOrYrl7mXw" name="" incoming="_4d3e8O7tEfGDrOrYrl7mXw" outgoing="__SjCUO7uEfGDrOrYrl7mXw _-0sMMO7vEfGDrOrYrl7mXw" inPartition="_Q2iKYO7XEfGDrOrYrl7mXw"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_-L4xsO7tEfGDrOrYrl7mXw" name="View Error and Revise Details" incoming="__SjCUO7uEfGDrOrYrl7mXw" outgoing="_UMzrMO7uEfGDrOrYrl7mXw" inPartition="_N_-M8O7XEfGDrOrYrl7mXw"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_DtTL0O7uEfGDrOrYrl7mXw" name="" incoming="_UMzrMO7uEfGDrOrYrl7mXw" outgoing="_VnhgQO7vEfGDrOrYrl7mXw _wqhMgO7vEfGDrOrYrl7mXw" inPartition="_N_-M8O7XEfGDrOrYrl7mXw"/>
+    <node xmi:type="uml:ActivityFinalNode" xmi:id="_ugVz8O7vEfGDrOrYrl7mXw" name="" incoming="_wqhMgO7vEfGDrOrYrl7mXw" inPartition="_N_-M8O7XEfGDrOrYrl7mXw"/>
+    <node xmi:type="uml:ForkNode" xmi:id="_7ZQAEO7vEfGDrOrYrl7mXw" name="" incoming="_-0sMMO7vEfGDrOrYrl7mXw" outgoing="_TZr6QO7wEfGDrOrYrl7mXw _UbtX8O7wEfGDrOrYrl7mXw _VGCuYO7wEfGDrOrYrl7mXw" inPartition="_Q2iKYO7XEfGDrOrYrl7mXw"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_FlP6AO7wEfGDrOrYrl7mXw" name="Create Isolated DB Schema" incoming="_TZr6QO7wEfGDrOrYrl7mXw" outgoing="_cw9LoO7wEfGDrOrYrl7mXw" inPartition="_Q2iKYO7XEfGDrOrYrl7mXw"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_HzYlgO7wEfGDrOrYrl7mXw" name="Spin Up Container Namespace" incoming="_VGCuYO7wEfGDrOrYrl7mXw" outgoing="_ebO8IO7wEfGDrOrYrl7mXw" inPartition="_Q2iKYO7XEfGDrOrYrl7mXw"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_K02LYO7wEfGDrOrYrl7mXw" name="Allocate Encrypted Storage Buckets" incoming="_UbtX8O7wEfGDrOrYrl7mXw" outgoing="_dtivsO7wEfGDrOrYrl7mXw" inPartition="_Q2iKYO7XEfGDrOrYrl7mXw"/>
+    <node xmi:type="uml:JoinNode" xmi:id="_ap70wO7wEfGDrOrYrl7mXw" name="" incoming="_cw9LoO7wEfGDrOrYrl7mXw _dtivsO7wEfGDrOrYrl7mXw _ebO8IO7wEfGDrOrYrl7mXw" inPartition="_Q2iKYO7XEfGDrOrYrl7mXw"/>
   </packagedElement>
 </uml:Model>
