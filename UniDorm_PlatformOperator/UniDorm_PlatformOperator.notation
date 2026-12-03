@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notation:Diagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/papyrus/infra/gmfdiag/style" xmi:id="_MoZU0O69EfGfLcnbPyP2KQ" type="UseCase" name="PO_UseCase_Diagram" measurementUnit="Pixel">
+  <styles xsi:type="notation:StringValueStyle" xmi:id="_MoZU0e69EfGfLcnbPyP2KQ" name="diagram_compatibility_version" stringValue="1.4.0"/>
+  <styles xsi:type="notation:DiagramStyle" xmi:id="_MoZU0u69EfGfLcnbPyP2KQ"/>
+  <styles xsi:type="style:PapyrusDiagramStyle" xmi:id="_MoZU0-69EfGfLcnbPyP2KQ" diagramKindId="org.eclipse.papyrus.uml.diagram.useCase">
+    <owner href="UniDorm_PlatformOperator.uml#_MjyhoO69EfGfLcnbPyP2KQ"/>
+  </styles>
+  <element href="UniDorm_PlatformOperator.uml#_MjyhoO69EfGfLcnbPyP2KQ"/>
+</notation:Diagram>
