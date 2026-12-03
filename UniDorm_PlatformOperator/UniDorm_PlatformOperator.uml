@@ -3,4 +3,22 @@
   <packageImport xmi:type="uml:PackageImport" xmi:id="_MpWXEO69EfGfLcnbPyP2KQ">
     <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
   </packageImport>
+  <packagedElement xmi:type="uml:Component" xmi:id="_oS42MO7OEfGDrOrYrl7mXw" name="UniDorm Platform Operator Subsystem" useCase="_vurc4O7PEfGDrOrYrl7mXw _0i4ywO7PEfGDrOrYrl7mXw _4jGf4O7PEfGDrOrYrl7mXw _81mP0O7PEfGDrOrYrl7mXw _ARLl4O7QEfGDrOrYrl7mXw _KuNlcO7QEfGDrOrYrl7mXw _NunbYO7QEfGDrOrYrl7mXw _QpTD0O7QEfGDrOrYrl7mXw _ZB1cEO7QEfGDrOrYrl7mXw _e6EawO7QEfGDrOrYrl7mXw _hPHmkO7QEfGDrOrYrl7mXw _mO_Z4O7QEfGDrOrYrl7mXw">
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_vurc4O7PEfGDrOrYrl7mXw" name="Onboard New University Tenant" subject="_oS42MO7OEfGDrOrYrl7mXw"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_0i4ywO7PEfGDrOrYrl7mXw" name="Configure Tenant Customisation" subject="_oS42MO7OEfGDrOrYrl7mXw"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_4jGf4O7PEfGDrOrYrl7mXw" name="Manage Tenant Lifecycle" subject="_oS42MO7OEfGDrOrYrl7mXw"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_81mP0O7PEfGDrOrYrl7mXw" name="Inspect Global Audit Logs" subject="_oS42MO7OEfGDrOrYrl7mXw"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_ARLl4O7QEfGDrOrYrl7mXw" name="Configure SaaS Subscription Plans" subject="_oS42MO7OEfGDrOrYrl7mXw"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_KuNlcO7QEfGDrOrYrl7mXw" name="Generate Automated B2B Invoices" subject="_oS42MO7OEfGDrOrYrl7mXw"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_NunbYO7QEfGDrOrYrl7mXw" name="Deploy &amp; Monitor AI/ML Models" subject="_oS42MO7OEfGDrOrYrl7mXw"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_QpTD0O7QEfGDrOrYrl7mXw" name="Generate Cross-Tenant Benchmarks" subject="_oS42MO7OEfGDrOrYrl7mXw"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_ZB1cEO7QEfGDrOrYrl7mXw" name="Send Platform-Wide System Broadcasts" subject="_oS42MO7OEfGDrOrYrl7mXw"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_e6EawO7QEfGDrOrYrl7mXw" name="Record Immutable Audit Log" subject="_oS42MO7OEfGDrOrYrl7mXw"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_hPHmkO7QEfGDrOrYrl7mXw" name="Meter Tenant Resource Usage" subject="_oS42MO7OEfGDrOrYrl7mXw"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_mO_Z4O7QEfGDrOrYrl7mXw" name="Run Continuous Active ML Retraining" subject="_oS42MO7OEfGDrOrYrl7mXw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_K8vmIO7PEfGDrOrYrl7mXw" name="Platform Operator"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_SCFRIO7PEfGDrOrYrl7mXw" name="Cloud Infrastructure Provider"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_XA4GYO7PEfGDrOrYrl7mXw" name="Enterprise Payment Gateway"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_ZYxx4O7PEfGDrOrYrl7mXw" name="University Client Subsystems"/>
 </uml:Model>
