@@ -205,11 +205,51 @@
     <node xmi:type="uml:ActivityFinalNode" xmi:id="_uBh6kO77EfGDrOrYrl7mXw" name="" incoming="_unkKYO78EfGDrOrYrl7mXw" inPartition="_N_-M8O7XEfGDrOrYrl7mXw"/>
   </packagedElement>
   <packagedElement xmi:type="uml:Package" xmi:id="_fLl9EO8nEfGDrOrYrl7mXw" name="UniDorm Platform Operator Subsystem">
-    <packagedElement xmi:type="uml:Component" xmi:id="_s9_V8O8nEfGDrOrYrl7mXw" name="Tenant Provisioning Engine"/>
-    <packagedElement xmi:type="uml:Component" xmi:id="_v6s-sO8nEfGDrOrYrl7mXw" name="Tenant Lifecycle &amp; Customisation Manager"/>
-    <packagedElement xmi:type="uml:Component" xmi:id="_yJLBYO8nEfGDrOrYrl7mXw" name="SaaS Billing &amp; Metering Service"/>
-    <packagedElement xmi:type="uml:Component" xmi:id="_3BLSIO8nEfGDrOrYrl7mXw" name="Immutable Audit &amp; Compliance Logger"/>
-    <packagedElement xmi:type="uml:Component" xmi:id="_59EbgO8nEfGDrOrYrl7mXw" name="AI/ML Model Governance &amp; Analytics Engine"/>
-    <packagedElement xmi:type="uml:Component" xmi:id="_9wCW0O8nEfGDrOrYrl7mXw" name="Platform Broadcast &amp; Notification Dispatcher"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_s9_V8O8nEfGDrOrYrl7mXw" name="Tenant Provisioning Engine">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_O3W8wO8rEfGDrOrYrl7mXw" client="_s9_V8O8nEfGDrOrYrl7mXw" supplier="_DqTq8O8qEfGDrOrYrl7mXw" contract="_DqTq8O8qEfGDrOrYrl7mXw"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_zEkV0O8rEfGDrOrYrl7mXw" client="_s9_V8O8nEfGDrOrYrl7mXw" supplier="_ShloQO8qEfGDrOrYrl7mXw"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_3xuBcO8rEfGDrOrYrl7mXw" client="_s9_V8O8nEfGDrOrYrl7mXw" supplier="_xIwl4O8qEfGDrOrYrl7mXw"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_v6s-sO8nEfGDrOrYrl7mXw" name="Tenant Lifecycle &amp; Customisation Manager">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_Rpj-oO8rEfGDrOrYrl7mXw" client="_v6s-sO8nEfGDrOrYrl7mXw" supplier="_HaEhQO8qEfGDrOrYrl7mXw" contract="_HaEhQO8qEfGDrOrYrl7mXw"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_1Pf8UO8rEfGDrOrYrl7mXw" client="_v6s-sO8nEfGDrOrYrl7mXw" supplier="_ShloQO8qEfGDrOrYrl7mXw"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_yJLBYO8nEfGDrOrYrl7mXw" name="SaaS Billing &amp; Metering Service">
+      <packagedElement xmi:type="uml:Usage" xmi:id="_-xP_YO8rEfGDrOrYrl7mXw" client="_yJLBYO8nEfGDrOrYrl7mXw" supplier="_0IcqIO8qEfGDrOrYrl7mXw"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_3BLSIO8nEfGDrOrYrl7mXw" name="Immutable Audit &amp; Compliance Logger">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_VFONMO8rEfGDrOrYrl7mXw" client="_3BLSIO8nEfGDrOrYrl7mXw" supplier="_KR4b4O8qEfGDrOrYrl7mXw" contract="_KR4b4O8qEfGDrOrYrl7mXw"/>
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_dRaLgO8rEfGDrOrYrl7mXw" client="_3BLSIO8nEfGDrOrYrl7mXw" supplier="_ShloQO8qEfGDrOrYrl7mXw" contract="_ShloQO8qEfGDrOrYrl7mXw"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_59EbgO8nEfGDrOrYrl7mXw" name="AI/ML Model Governance &amp; Analytics Engine">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_YyGHkO8rEfGDrOrYrl7mXw" client="_59EbgO8nEfGDrOrYrl7mXw" supplier="_NUzaUO8qEfGDrOrYrl7mXw" contract="_NUzaUO8qEfGDrOrYrl7mXw"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_ElVd4O8sEfGDrOrYrl7mXw" client="_59EbgO8nEfGDrOrYrl7mXw" supplier="_3KkXUO8qEfGDrOrYrl7mXw"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_9wCW0O8nEfGDrOrYrl7mXw" name="Platform Broadcast &amp; Notification Dispatcher">
+      <packagedElement xmi:type="uml:Usage" xmi:id="_BSJO0O8sEfGDrOrYrl7mXw" client="_9wCW0O8nEfGDrOrYrl7mXw" supplier="_3KkXUO8qEfGDrOrYrl7mXw"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interface" xmi:id="_ShloQO8qEfGDrOrYrl7mXw" name="IAuditWrite"/>
   </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_svyFYO8oEfGDrOrYrl7mXw" name="Operator Admin Portal UI">
+    <packagedElement xmi:type="uml:Usage" xmi:id="_o9OSYO8rEfGDrOrYrl7mXw" client="_svyFYO8oEfGDrOrYrl7mXw" supplier="_DqTq8O8qEfGDrOrYrl7mXw"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_rH6oUO8rEfGDrOrYrl7mXw" client="_svyFYO8oEfGDrOrYrl7mXw" supplier="_HaEhQO8qEfGDrOrYrl7mXw"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_tSAhUO8rEfGDrOrYrl7mXw" client="_svyFYO8oEfGDrOrYrl7mXw" supplier="_KR4b4O8qEfGDrOrYrl7mXw"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_u5akAO8rEfGDrOrYrl7mXw" client="_svyFYO8oEfGDrOrYrl7mXw" supplier="_NUzaUO8qEfGDrOrYrl7mXw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_1rZVgO8oEfGDrOrYrl7mXw" name="Cloud Infrastructure Provider API">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_ipcnMO8rEfGDrOrYrl7mXw" client="_1rZVgO8oEfGDrOrYrl7mXw" supplier="_xIwl4O8qEfGDrOrYrl7mXw" contract="_xIwl4O8qEfGDrOrYrl7mXw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_4e7NEO8oEfGDrOrYrl7mXw" name="Enterprise Payment Gateway API">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_kPGWYO8rEfGDrOrYrl7mXw" client="_4e7NEO8oEfGDrOrYrl7mXw" supplier="_0IcqIO8qEfGDrOrYrl7mXw" contract="_0IcqIO8qEfGDrOrYrl7mXw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_7BvIEO8oEfGDrOrYrl7mXw" name="University Client Subsystems">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_lYnjMO8rEfGDrOrYrl7mXw" client="_7BvIEO8oEfGDrOrYrl7mXw" supplier="_3KkXUO8qEfGDrOrYrl7mXw" contract="_3KkXUO8qEfGDrOrYrl7mXw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_DqTq8O8qEfGDrOrYrl7mXw" name="ITenantOnboardingAPI"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_HaEhQO8qEfGDrOrYrl7mXw" name="ITenantLifecycleAPI"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_KR4b4O8qEfGDrOrYrl7mXw" name="IAuditInspectionAPI"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_NUzaUO8qEfGDrOrYrl7mXw" name="IMLModelManagementAPI"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_xIwl4O8qEfGDrOrYrl7mXw" name="ICloudProvisioningAPI"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_0IcqIO8qEfGDrOrYrl7mXw" name="IPaymentGatewayAPI"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_3KkXUO8qEfGDrOrYrl7mXw" name="ITenantWebhookAPI"/>
 </uml:Model>
