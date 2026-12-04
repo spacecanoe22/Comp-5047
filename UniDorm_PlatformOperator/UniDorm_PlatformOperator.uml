@@ -252,4 +252,155 @@
   <packagedElement xmi:type="uml:Interface" xmi:id="_xIwl4O8qEfGDrOrYrl7mXw" name="ICloudProvisioningAPI"/>
   <packagedElement xmi:type="uml:Interface" xmi:id="_0IcqIO8qEfGDrOrYrl7mXw" name="IPaymentGatewayAPI"/>
   <packagedElement xmi:type="uml:Interface" xmi:id="_3KkXUO8qEfGDrOrYrl7mXw" name="ITenantWebhookAPI"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_iuAFUO9SEfGDrOrYrl7mXw" name="ITenantOnboardingAPI">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_xEgQ0O9SEfGDrOrYrl7mXw" name=" onboardTenant(operatorId: String, universityName: String, subdomain: String, region: String, planId: String): OnboardingResult" visibility="public"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_mC1TIO9SEfGDrOrYrl7mXw" name="ICloudProvisioningAPI">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_03bI0O9SEfGDrOrYrl7mXw" name="provisionIsolatedStack(tenantId: String, subdomain: String, region: String): StackAllocationDTO"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_1a0JwO9SEfGDrOrYrl7mXw" name="rollbackStack(stackId: String): Boolean"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_osIQoO9SEfGDrOrYrl7mXw" name="IAuditWrite">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_0aTH8O9SEfGDrOrYrl7mXw" name="appendAuditEvent(actorId: String, actionType: String, targetTenantId: String, payloadHash: String): String"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_KmTBUO9ZEfGDrOrYrl7mXw" name="TenantProvisioningService" visibility="public">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_mK9QMO9ZEfGDrOrYrl7mXw" name="activeRequests" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_QebNIO9rEfGDrOrYrl7mXw" client="_KmTBUO9ZEfGDrOrYrl7mXw" supplier="_iuAFUO9SEfGDrOrYrl7mXw" contract="_iuAFUO9SEfGDrOrYrl7mXw"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_75A4EO9ZEfGDrOrYrl7mXw" name="onboardTenant(operatorId: String, universityName: String, subdomain: String, region: String, planId: String): OnboardingResult"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_DvNYQO9aEfGDrOrYrl7mXw" name="verifyIsolation(stack: StackAllocationDTO): Boolean" visibility="private"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_NzwmYO9aEfGDrOrYrl7mXw" name="TenantConfigValidator">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_Qzpe8O9aEfGDrOrYrl7mXw" name="allowedRegion" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="_dkIu4O9aEfGDrOrYrl7mXw" name="LiteralString1" value="uk-west"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_nkjq8O9aEfGDrOrYrl7mXw" name="validateConfig(subdomain: String, region: String): Boolean"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_p2LIQO9aEfGDrOrYrl7mXw" name="checkSubdomainAvailable(subdomain: String): Boolean"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_upvk8O9aEfGDrOrYrl7mXw" name="TenantRepository">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_zUF0MO9aEfGDrOrYrl7mXw" name="connectionPoolSize" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_zXL0Ye9uEfGDrOrYrl7mXw" name="universitytenant" type="_tI4qoO9kEfGDrOrYrl7mXw" aggregation="shared" association="_zXJYIO9uEfGDrOrYrl7mXw">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_I4nVgO9vEfGDrOrYrl7mXw" name="LiteralInteger1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_I4nVge9vEfGDrOrYrl7mXw" name="LiteralUnlimitedNatural1" value="*"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_6gSVIO9aEfGDrOrYrl7mXw" name="Operation2"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="__EUK4O9jEfGDrOrYrl7mXw" name="updateStatus(tenantId: String, status: String): Boolean"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_tI4qoO9kEfGDrOrYrl7mXw" name="UniversityTenant" visibility="public">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_wdIpoO9kEfGDrOrYrl7mXw" name="tenantId" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_8Du5UO9kEfGDrOrYrl7mXw" name="universityName" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_BI9GsO9lEfGDrOrYrl7mXw" name="subdomain" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_EUP-AO9lEfGDrOrYrl7mXw" name="region" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_MJCI8O9lEfGDrOrYrl7mXw" name="planId" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_QOp6gO9lEfGDrOrYrl7mXw" name="status" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_UIsHIO9lEfGDrOrYrl7mXw" name="activate(): void"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_Z_WYgO9lEfGDrOrYrl7mXw" name="markFailed(): void"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_daC9wO9lEfGDrOrYrl7mXw" name="StackAllocationDTO">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_WTL2gO9qEfGDrOrYrl7mXw" name="stackId" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_a3UJAO9qEfGDrOrYrl7mXw" name="dbSchemaName" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_nMUW0O9qEfGDrOrYrl7mXw" name="k8sNamespace" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_ung9EO9qEfGDrOrYrl7mXw" name="storageBucketUri" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_yDTHcO9qEfGDrOrYrl7mXw" name="isHealthy" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_2D_VsO9qEfGDrOrYrl7mXw" name="isComplete(): Boolean"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_ThPd4O9rEfGDrOrYrl7mXw" client="_KmTBUO9ZEfGDrOrYrl7mXw" supplier="_mC1TIO9SEfGDrOrYrl7mXw"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_XN5V0O9rEfGDrOrYrl7mXw" client="_KmTBUO9ZEfGDrOrYrl7mXw" supplier="_osIQoO9SEfGDrOrYrl7mXw"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_i0O_cO9uEfGDrOrYrl7mXw" memberEnd="_i0TQ4e9uEfGDrOrYrl7mXw _i0VGEO9uEfGDrOrYrl7mXw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_i0Sp0O9uEfGDrOrYrl7mXw" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_i0TQ4O9uEfGDrOrYrl7mXw" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_i0TQ4e9uEfGDrOrYrl7mXw" name="tenantconfigvalidator" type="_NzwmYO9aEfGDrOrYrl7mXw" association="_i0O_cO9uEfGDrOrYrl7mXw"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_i0VGEO9uEfGDrOrYrl7mXw" name="tenantprovisioningservice" type="_KmTBUO9ZEfGDrOrYrl7mXw" association="_i0O_cO9uEfGDrOrYrl7mXw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_kknX8O9uEfGDrOrYrl7mXw" memberEnd="_kksQcu9uEfGDrOrYrl7mXw _kkuFoO9uEfGDrOrYrl7mXw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_kksQcO9uEfGDrOrYrl7mXw" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_kksQce9uEfGDrOrYrl7mXw" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_kksQcu9uEfGDrOrYrl7mXw" name="tenantrepository" type="_upvk8O9aEfGDrOrYrl7mXw" association="_kknX8O9uEfGDrOrYrl7mXw"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_kkuFoO9uEfGDrOrYrl7mXw" name="tenantprovisioningservice" type="_KmTBUO9ZEfGDrOrYrl7mXw" association="_kknX8O9uEfGDrOrYrl7mXw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_muvGIO9uEfGDrOrYrl7mXw" memberEnd="_muz-oe9uEfGDrOrYrl7mXw _mu1z0O9uEfGDrOrYrl7mXw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_muzXkO9uEfGDrOrYrl7mXw" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_muz-oO9uEfGDrOrYrl7mXw" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_muz-oe9uEfGDrOrYrl7mXw" name="stackallocationdto" type="_daC9wO9lEfGDrOrYrl7mXw" association="_muvGIO9uEfGDrOrYrl7mXw">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_DcaLgO9vEfGDrOrYrl7mXw" name="LiteralInteger1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_DcaLge9vEfGDrOrYrl7mXw" name="LiteralUnlimitedNatural1" value="*"/>
+    </ownedEnd>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_mu1z0O9uEfGDrOrYrl7mXw" name="tenantprovisioningservice" type="_KmTBUO9ZEfGDrOrYrl7mXw" association="_muvGIO9uEfGDrOrYrl7mXw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_zXJYIO9uEfGDrOrYrl7mXw" memberEnd="_zXL0Ye9uEfGDrOrYrl7mXw _zXNpke9uEfGDrOrYrl7mXw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_zXLNUO9uEfGDrOrYrl7mXw" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_zXL0YO9uEfGDrOrYrl7mXw" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_zXNpke9uEfGDrOrYrl7mXw" name="tenantrepository" type="_upvk8O9aEfGDrOrYrl7mXw" association="_zXJYIO9uEfGDrOrYrl7mXw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interaction" xmi:id="_nINQcO_6EfGDrOrYrl7mXw" name="Interaction49">
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_J1H7cO_7EfGDrOrYrl7mXw" name="ITenantOnboardingAPI" coveredBy="_vxlPIO_8EfGDrOrYrl7mXw _vxwOQO_8EfGDrOrYrl7mXw _2xWTEO_7EfGDrOrYrl7mXw _ryAzgPACEfGDrOrYrl7mXw _wW87IO_-EfGDrOrYrl7mXw _oRM30PAFEfGDrOrYrl7mXw"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_MQdVcO_7EfGDrOrYrl7mXw" name="TenantProvisioningService" coveredBy="_bCph8O_8EfGDrOrYrl7mXw _I8UOsO_8EfGDrOrYrl7mXw _vxlPIO_8EfGDrOrYrl7mXw _vxwOQO_8EfGDrOrYrl7mXw _2xYvUO_7EfGDrOrYrl7mXw _rx7T8PACEfGDrOrYrl7mXw _wW87IO_-EfGDrOrYrl7mXw"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_Nu9TwO_7EfGDrOrYrl7mXw" name="TenantConfigValidator" coveredBy="_bCoT0O_8EfGDrOrYrl7mXw _I8XSAO_8EfGDrOrYrl7mXw _vxlPIO_8EfGDrOrYrl7mXw _vxwOQO_8EfGDrOrYrl7mXw _I9f6cO_8EfGDrOrYrl7mXw _wW87IO_-EfGDrOrYrl7mXw _I9aa4O_8EfGDrOrYrl7mXw"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_PQKAwO_7EfGDrOrYrl7mXw" name="ICloudProvisioningAPI" coveredBy="_vxlPIO_8EfGDrOrYrl7mXw _vxwOQO_8EfGDrOrYrl7mXw _wW87IO_-EfGDrOrYrl7mXw"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_Q0hWgO_7EfGDrOrYrl7mXw" name="TenantRepository" coveredBy="_vxlPIO_8EfGDrOrYrl7mXw _vxwOQO_8EfGDrOrYrl7mXw _wW87IO_-EfGDrOrYrl7mXw"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_T_TQcO_7EfGDrOrYrl7mXw" name="IAuditWrite" coveredBy="_vxlPIO_8EfGDrOrYrl7mXw _vxwOQO_8EfGDrOrYrl7mXw _wW87IO_-EfGDrOrYrl7mXw"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_bCoT0O_8EfGDrOrYrl7mXw" name="Message27SendEvent" covered="_Nu9TwO_7EfGDrOrYrl7mXw" message="_bClQgO_8EfGDrOrYrl7mXw"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_bCph8O_8EfGDrOrYrl7mXw" name="Message27ReceiveEvent" covered="_MQdVcO_7EfGDrOrYrl7mXw" message="_bClQgO_8EfGDrOrYrl7mXw"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_I8UOsO_8EfGDrOrYrl7mXw" name="Message17SendEvent" covered="_MQdVcO_7EfGDrOrYrl7mXw" message="_I8P9QO_8EfGDrOrYrl7mXw"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_I8XSAO_8EfGDrOrYrl7mXw" name="Message17ReceiveEvent" covered="_Nu9TwO_7EfGDrOrYrl7mXw" message="_I8P9QO_8EfGDrOrYrl7mXw"/>
+    <fragment xmi:type="uml:BehaviorExecutionSpecification" xmi:id="_I9aa4O_8EfGDrOrYrl7mXw" name="BehaviorExecutionSpecification20" covered="_Nu9TwO_7EfGDrOrYrl7mXw" finish="_I9f6cO_8EfGDrOrYrl7mXw" start="_I8XSAO_8EfGDrOrYrl7mXw"/>
+    <fragment xmi:type="uml:CombinedFragment" xmi:id="_vxlPIO_8EfGDrOrYrl7mXw" name="CombinedFragment30" covered="_PQKAwO_7EfGDrOrYrl7mXw _Q0hWgO_7EfGDrOrYrl7mXw _MQdVcO_7EfGDrOrYrl7mXw _T_TQcO_7EfGDrOrYrl7mXw _J1H7cO_7EfGDrOrYrl7mXw _Nu9TwO_7EfGDrOrYrl7mXw" interactionOperator="alt">
+      <operand xmi:type="uml:InteractionOperand" xmi:id="_vxwOQO_8EfGDrOrYrl7mXw" name="InteractionOperand0" covered="_PQKAwO_7EfGDrOrYrl7mXw _Q0hWgO_7EfGDrOrYrl7mXw _MQdVcO_7EfGDrOrYrl7mXw _T_TQcO_7EfGDrOrYrl7mXw _J1H7cO_7EfGDrOrYrl7mXw _Nu9TwO_7EfGDrOrYrl7mXw">
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_I9f6cO_8EfGDrOrYrl7mXw" name="Message22SendEvent" covered="_Nu9TwO_7EfGDrOrYrl7mXw"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_2xYvUO_7EfGDrOrYrl7mXw" name="Message9ReceiveEvent" covered="_MQdVcO_7EfGDrOrYrl7mXw" message="_2xT20O_7EfGDrOrYrl7mXw"/>
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_rx7T8PACEfGDrOrYrl7mXw" name="Message19SendEvent" covered="_MQdVcO_7EfGDrOrYrl7mXw" message="_rxyKAPACEfGDrOrYrl7mXw"/>
+        <guard xmi:type="uml:InteractionConstraint" xmi:id="_guwBwO__EfGDrOrYrl7mXw" name="InteractionConstraint1">
+          <specification xmi:type="uml:OpaqueExpression" xmi:id="_guyeAO__EfGDrOrYrl7mXw" name="constraintSpec">
+            <language>OCL</language>
+            <body>isValid == false</body>
+          </specification>
+        </guard>
+      </operand>
+      <operand xmi:type="uml:InteractionOperand" xmi:id="_wW87IO_-EfGDrOrYrl7mXw" name="InteractionOperand2" covered="_PQKAwO_7EfGDrOrYrl7mXw _Q0hWgO_7EfGDrOrYrl7mXw _MQdVcO_7EfGDrOrYrl7mXw _T_TQcO_7EfGDrOrYrl7mXw _J1H7cO_7EfGDrOrYrl7mXw _Nu9TwO_7EfGDrOrYrl7mXw">
+        <guard xmi:type="uml:InteractionConstraint" xmi:id="_OpqPMPAAEfGDrOrYrl7mXw" name="InteractionConstraint">
+          <specification xmi:type="uml:OpaqueExpression" xmi:id="_OpsrcPAAEfGDrOrYrl7mXw" name="constraintSpec">
+            <language>OCL</language>
+            <body>isValid == true</body>
+          </specification>
+        </guard>
+      </operand>
+    </fragment>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_2xWTEO_7EfGDrOrYrl7mXw" name="Message9SendEvent" covered="_J1H7cO_7EfGDrOrYrl7mXw" message="_2xT20O_7EfGDrOrYrl7mXw"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_ryAzgPACEfGDrOrYrl7mXw" name="Message19ReceiveEvent" covered="_J1H7cO_7EfGDrOrYrl7mXw" message="_rxyKAPACEfGDrOrYrl7mXw"/>
+    <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_oRM30PAFEfGDrOrYrl7mXw" name="Message19ReceiveEvent" covered="_J1H7cO_7EfGDrOrYrl7mXw" message="_oRDt4PAFEfGDrOrYrl7mXw"/>
+    <message xmi:type="uml:Message" xmi:id="_2xT20O_7EfGDrOrYrl7mXw" name="onboardTenant(operatorId, universityName, subdomain, region, planId)" receiveEvent="_2xYvUO_7EfGDrOrYrl7mXw" sendEvent="_2xWTEO_7EfGDrOrYrl7mXw"/>
+    <message xmi:type="uml:Message" xmi:id="_I8P9QO_8EfGDrOrYrl7mXw" name="validateConfig(subdomain, region)" receiveEvent="_I8XSAO_8EfGDrOrYrl7mXw" sendEvent="_I8UOsO_8EfGDrOrYrl7mXw"/>
+    <message xmi:type="uml:Message" xmi:id="_bClQgO_8EfGDrOrYrl7mXw" name="isValid: Boolean" messageSort="reply" receiveEvent="_bCph8O_8EfGDrOrYrl7mXw" sendEvent="_bCoT0O_8EfGDrOrYrl7mXw"/>
+    <message xmi:type="uml:Message" xmi:id="_rxyKAPACEfGDrOrYrl7mXw" name="OnboardingResult(status=&quot;INVALID_CONFIG&quot;)" messageSort="reply" receiveEvent="_ryAzgPACEfGDrOrYrl7mXw" sendEvent="_rx7T8PACEfGDrOrYrl7mXw"/>
+    <message xmi:type="uml:Message" xmi:id="_oRDt4PAFEfGDrOrYrl7mXw" name="onboardTenant(operatorId, universityName, subdomain, region, planId)" messageSort="asynchCall" receiveEvent="_oRM30PAFEfGDrOrYrl7mXw"/>
+  </packagedElement>
 </uml:Model>
